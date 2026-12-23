@@ -32,6 +32,38 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://nothing17777.github.io/ad-signal-lab/"><img src="images/ad-signal-lab.jpg" alt="Screenshot of Ad Signal Lab" width="100%"></a>
+<h3>Ad Signal Lab</h3>
+<p>Measures what ads really caused while hiding who saw them. Handles <b>23,000 events per second</b> in batches.</p>
+<p><sub>TypeScript · Differential privacy</sub></p>
+<p><a href="https://github.com/nothing17777/ad-signal-lab">Code</a> &nbsp;·&nbsp; <a href="https://nothing17777.github.io/ad-signal-lab/">Live site</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://nothing17777.github.io/raft-kv/"><img src="images/raft-kv.jpg" alt="Screenshot of Raft Database" width="100%"></a>
+<h3>Raft Database</h3>
+<p>Keeps data correct when servers crash. No failures in <b>200,000</b> simulated runs.</p>
+<p><sub>C++20 · Raft</sub></p>
+<p><a href="https://github.com/nothing17777/raft-kv">Code</a> &nbsp;·&nbsp; <a href="https://nothing17777.github.io/raft-kv/">Live site</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://nothing17777.github.io/tracking-checker/"><img src="images/tracking-checker.jpg" alt="Screenshot of Tracking Checker" width="100%"></a>
+<h3>Tracking Checker</h3>
+<p>Chrome extension that catches double-counted purchases and exposed personal data in ad tracking.</p>
+<p><sub>TypeScript · Manifest V3</sub></p>
+<p><a href="https://github.com/nothing17777/tracking-checker">Code</a> &nbsp;·&nbsp; <a href="https://nothing17777.github.io/tracking-checker/">Live site</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://nothing17777.github.io/private-search/"><img src="images/private-search.jpg" alt="Screenshot of Private Search" width="100%"></a>
+<h3>Private Search</h3>
+<p>Mac app that finds your files by meaning. Nothing leaves your computer.</p>
+<p><sub>Swift · SwiftUI · SQLite</sub></p>
+<p><a href="https://github.com/nothing17777/private-search">Code</a> &nbsp;·&nbsp; <a href="https://nothing17777.github.io/private-search/">Live site</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://nothing17777.github.io/melt-map/"><img src="images/melt-map.jpg" alt="Screenshot of Melt Map" width="100%"></a>
 <h3>Melt Map</h3>
 <p>Shows kids how hot their school gets, across <b>5,842</b> California elementary schools.</p>
@@ -57,7 +89,7 @@
 <td width="50%" valign="top">
 <a href="https://nothing17777.github.io/school-site-kit/"><img src="images/school-site-kit.jpg" alt="Screenshot of School Website Kit" width="100%"></a>
 <h3>School Website Kit</h3>
-<p>A free website kit for small schools, in English and Spanish. The home page is only <b>31.5 kB</b>.</p>
+<p>A free website kit for small schools, in English and Spanish. The home page is only <b>30.1 kB</b>.</p>
 <p><sub>TypeScript · Node.js · Playwright</sub></p>
 <p><a href="https://github.com/nothing17777/school-site-kit">Code</a> &nbsp;·&nbsp; <a href="https://nothing17777.github.io/school-site-kit/">Live site</a></p>
 </td>
