@@ -87,11 +87,11 @@
 <p><a href="https://github.com/nothing17777/battery-monitor">Code</a> &nbsp;·&nbsp; <a href="https://nothing17777.github.io/battery-monitor/">Live site</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://nothing17777.github.io/school-site-kit/"><img src="images/school-site-kit.jpg" alt="Screenshot of School Website Kit" width="100%"></a>
-<h3>School Website Kit</h3>
-<p>A free website kit for small schools, in English and Spanish. The home page is only <b>30.1 kB</b>.</p>
-<p><sub>TypeScript · Node.js · Playwright</sub></p>
-<p><a href="https://github.com/nothing17777/school-site-kit">Code</a> &nbsp;·&nbsp; <a href="https://nothing17777.github.io/school-site-kit/">Live site</a></p>
+<a href="https://nothing17777.github.io/private-match/"><img src="images/private-match.jpg" alt="Screenshot of Private Match" width="100%"></a>
+<h3>Private Match</h3>
+<p>Counts the customers two companies share without either one showing its list. Compares <b>100,000</b> customers in 1.7 s.</p>
+<p><sub>C++20 · libsodium</sub></p>
+<p><a href="https://github.com/nothing17777/private-match">Code</a> &nbsp;·&nbsp; <a href="https://nothing17777.github.io/private-match/">Live site</a></p>
 </td>
 </tr>
 </table>
