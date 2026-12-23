@@ -46,6 +46,22 @@
 <p><a href="https://github.com/nothing17777/riot-esports-data-">Code</a> &nbsp;·&nbsp; <a href="https://riot-esports-data.vercel.app">Live site</a></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://nothing17777.github.io/battery-monitor/"><img src="images/battery-monitor.jpg" alt="Screenshot of Battery Monitor" width="100%"></a>
+<h3>Battery Monitor</h3>
+<p>Tracks charge and catches faults in a <b>simulated</b> electric vehicle battery. Recovers from a charge estimate that starts 20 points off.</p>
+<p><sub>C++20 · CAN · Kalman filter</sub></p>
+<p><a href="https://github.com/nothing17777/battery-monitor">Code</a> &nbsp;·&nbsp; <a href="https://nothing17777.github.io/battery-monitor/">Live site</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://nothing17777.github.io/school-site-kit/"><img src="images/school-site-kit.jpg" alt="Screenshot of School Website Kit" width="100%"></a>
+<h3>School Website Kit</h3>
+<p>A free website kit for small schools, in English and Spanish. The home page is only <b>31.5 kB</b>.</p>
+<p><sub>TypeScript · Node.js · Playwright</sub></p>
+<p><a href="https://github.com/nothing17777/school-site-kit">Code</a> &nbsp;·&nbsp; <a href="https://nothing17777.github.io/school-site-kit/">Live site</a></p>
+</td>
+</tr>
 </table>
 
 ## Open source
