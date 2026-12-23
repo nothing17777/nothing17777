@@ -98,6 +98,9 @@
 
 ## Open source
 
+- **[Prebid.js](https://github.com/prebid/Prebid.js/pull/16647)**, ad auction software: fixed currency rounding that could make the wrong ad win. *In review.*
+- **[PDF.js](https://github.com/mozilla/pdf.js/pull/22827)**, Firefox's PDF viewer: stopped zero from showing in red like a negative number. *In review.*
+- **[Submitty](https://github.com/Submitty/Submitty/pull/13876)**, college grading software: stopped one course change from altering a student's other courses. *In review.*
 - **[Feast](https://github.com/feast-dev/feast/pull/7440)**, a machine learning data platform: fixed a bug that dropped parts of documents before AI search could see them. *In review.*
 - **[survev](https://github.com/survev/survev/pull/571)**, a multiplayer browser game: added one-command setup with Docker. *In review.*
 - **[School Heat Exposure](https://github.com/tylerhoong-rgb/School-Heat-Exposure-/pulls?q=is%3Apr+author%3Anothing17777+is%3Amerged)**, a climate research project: built its website. *6 pull requests merged.*
