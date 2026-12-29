@@ -98,6 +98,8 @@
 
 ## Open source
 
+- **[Rspack](https://github.com/web-infra-dev/rspack/pull/18519)**, ByteDance's web bundler written in Rust: stopped the build from deleting code the app still uses. *In review.*
+- **[Fluent UI](https://github.com/microsoft/fluentui/pull/37611)**, Microsoft's design system: screen readers are now told when a dropdown is required. *In review.*
 - **Lynx**, the app framework from TikTok's parent company: fixed a [loading error on the web](https://github.com/lynx-family/lynx-stack/pull/4718) and [stale styles in its test tools](https://github.com/lynx-family/lynx-stack/pull/4719). *In review.*
 - **[Apache ECharts](https://github.com/apache/echarts/pull/22119)**, a charting library: midnight now shows as 12 AM instead of 00 AM. *In review.*
 - **[Prebid.js](https://github.com/prebid/Prebid.js/pull/16647)**, ad auction software: fixed currency rounding that could make the wrong ad win. *Merged.*
