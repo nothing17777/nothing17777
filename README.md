@@ -80,11 +80,11 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://nothing17777.github.io/battery-monitor/"><img src="images/battery-monitor.jpg" alt="Screenshot of Battery Monitor" width="100%"></a>
-<h3>Battery Monitor</h3>
-<p>Tracks charge and catches faults in a <b>simulated</b> electric vehicle battery. Recovers from a charge estimate that starts 20 points off.</p>
-<p><sub>C++20 · CAN · Kalman filter</sub></p>
-<p><a href="https://github.com/nothing17777/battery-monitor">Code</a> &nbsp;·&nbsp; <a href="https://nothing17777.github.io/battery-monitor/">Live site</a></p>
+<a href="https://nothing17777.github.io/swipe-ahead/"><img src="images/swipe-ahead.jpg" alt="Screenshot of Swipe Ahead" width="100%"></a>
+<h3>Swipe Ahead</h3>
+<p>Picks which video a feed should load next. <b>94%</b> start instantly on simulated mobile data, against 89% for the better fixed recipe.</p>
+<p><sub>JavaScript · Video streaming</sub></p>
+<p><a href="https://github.com/nothing17777/swipe-ahead">Code</a> &nbsp;·&nbsp; <a href="https://nothing17777.github.io/swipe-ahead/">Live site</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://nothing17777.github.io/private-match/"><img src="images/private-match.jpg" alt="Screenshot of Private Match" width="100%"></a>
@@ -98,10 +98,12 @@
 
 ## Open source
 
-- **[Prebid.js](https://github.com/prebid/Prebid.js/pull/16647)**, ad auction software: fixed currency rounding that could make the wrong ad win. *In review.*
+- **Lynx**, the app framework from TikTok's parent company: fixed a [loading error on the web](https://github.com/lynx-family/lynx-stack/pull/4718) and [stale styles in its test tools](https://github.com/lynx-family/lynx-stack/pull/4719). *In review.*
+- **[Apache ECharts](https://github.com/apache/echarts/pull/22119)**, a charting library: midnight now shows as 12 AM instead of 00 AM. *In review.*
+- **[Prebid.js](https://github.com/prebid/Prebid.js/pull/16647)**, ad auction software: fixed currency rounding that could make the wrong ad win. *Merged.*
 - **[PDF.js](https://github.com/mozilla/pdf.js/pull/22827)**, Firefox's PDF viewer: stopped zero from showing in red like a negative number. *In review.*
 - **[Submitty](https://github.com/Submitty/Submitty/pull/13876)**, college grading software: stopped one course change from altering a student's other courses. *In review.*
-- **[Feast](https://github.com/feast-dev/feast/pull/7440)**, a machine learning data platform: fixed a bug that dropped parts of documents before AI search could see them. *In review.*
+- **[Feast](https://github.com/feast-dev/feast/pull/7440)**, a machine learning data platform: fixed a bug that dropped parts of documents before AI search could see them. *Merged.*
 - **[survev](https://github.com/survev/survev/pull/571)**, a multiplayer browser game: added one-command setup with Docker. *In review.*
 - **[School Heat Exposure](https://github.com/tylerhoong-rgb/School-Heat-Exposure-/pulls?q=is%3Apr+author%3Anothing17777+is%3Amerged)**, a climate research project: built its website. *6 pull requests merged.*
 
