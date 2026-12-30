@@ -98,6 +98,7 @@
 
 ## Open source
 
+- **[Google Agent Development Kit](https://github.com/google/adk-js/pull/1781)**, Google's toolkit for building AI agents: fixed tool calls that were lost when their text had a code block in it. *In review.*
 - **Lynx**, the app framework from TikTok's parent company: fixed a [loading error on the web](https://github.com/lynx-family/lynx-stack/pull/4718) *(merged)* and [stale styles in its test tools](https://github.com/lynx-family/lynx-stack/pull/4719) *(in review)*.
 - **[Fluent UI](https://github.com/microsoft/fluentui/pull/37611)**, Microsoft's design system: screen readers are now told when a dropdown is required. *In review.*
 - **[Apache ECharts](https://github.com/apache/echarts/pull/22119)**, a charting library: midnight now shows as 12 AM instead of 00 AM. *In review.*
