@@ -2,7 +2,7 @@
 
 <p align="center">
   Computer science at UCLA · Software engineer intern at Vacation Inn LA<br>
-  <b>Looking for a software engineering internship</b>
+  <b>Graduating May 2028. Looking for a summer 2027 software engineering internship</b>
 </p>
 
 <p align="center">
